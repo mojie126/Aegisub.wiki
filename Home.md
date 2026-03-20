@@ -1,6 +1,4 @@
 Welcome to the Aegisub wiki!
 
-* [AssRocket VSFilterMod 使用文档](https://github.com/mojie126/AssRocket-Release/wiki/AssRocket-VSFilterMod-%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3)
-* [Lua extension](https://github.com/mojie126/AssRocket-Release/wiki/Lua%E2%80%90Extension)
-* [New override tags](https://github.com/mojie126/AssRocket-Release/wiki/New%E2%80%90Tags)
-* [音频加水印 Audiowmark 使用方法](https://github.com/mojie126/AssRocket-Release/wiki/%E9%9F%B3%E9%A2%91%E5%8A%A0%E6%B0%B4%E5%8D%B0-Audiowmark-%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95)
+* [摩卡追踪使用手册](https://github.com/mojie126/Aegisub/wiki/%E6%91%A9%E5%8D%A1%E8%BF%BD%E8%B8%AA%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C)
+* [摩卡追踪参数速查表](https://github.com/mojie126/Aegisub/wiki/%E6%91%A9%E5%8D%A1%E8%BF%BD%E8%B8%AA%E5%8F%82%E6%95%B0%E9%80%9F%E6%9F%A5%E8%A1%A8)
