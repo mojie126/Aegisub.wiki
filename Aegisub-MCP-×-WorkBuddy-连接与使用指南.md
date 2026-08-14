@@ -74,7 +74,7 @@ Aegisub 的 MCP 服务默认是**关闭**的，需要手动打开一次：
 
 设置页界面如下图所示：勾选「启用 MCP 服务」，确认监听地址为 `127.0.0.1`、端口为 `7878`。
 
-<img width="1332" height="1202" alt="Aegisub MCP 服务偏好设置" src="https://github.com/user-attachments/assets/c9e594b6-05e6-4611-9c3b-7580df83a951" />
+<img width="720" height="650" alt="Aegisub MCP 服务偏好设置" src="https://github.com/user-attachments/assets/c9e594b6-05e6-4611-9c3b-7580df83a951" />
 
 ### 4.3 启动 Aegisub（服务随之启动）
 
