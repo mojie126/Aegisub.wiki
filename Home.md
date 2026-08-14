@@ -1,5 +1,6 @@
 Welcome to the Aegisub wiki!
 
+* [Aegisub MCP × WorkBuddy 连接与使用指南](https://github.com/mojie126/Aegisub/wiki/Aegisub-MCP-%C3%97-WorkBuddy-%E8%BF%9E%E6%8E%A5%E4%B8%8E%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97)
 * [AssRocket VSFilterMod 使用文档](https://github.com/mojie126/Aegisub/wiki/AssRocket-VSFilterMod-%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3)
 * [摩卡追踪使用手册](https://github.com/mojie126/Aegisub/wiki/%E6%91%A9%E5%8D%A1%E8%BF%BD%E8%B8%AA%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C)
 * [摩卡追踪参数速查表](https://github.com/mojie126/Aegisub/wiki/%E6%91%A9%E5%8D%A1%E8%BF%BD%E8%B8%AA%E5%8F%82%E6%95%B0%E9%80%9F%E6%9F%A5%E8%A1%A8)
